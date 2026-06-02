@@ -1,0 +1,316 @@
+{
+  "business": {
+    "name": "Haanji Amritsari Kulchas",
+    "category": "Punjabi restaurant",
+    "address": "\nShakti Extol, Zydus Hospital Rd, Thaltej, Ahmedabad, Gujarat 380059",
+    "phone": "\n087805 93527",
+    "email": "",
+    "website": "",
+    "mapUrl": "https://www.google.com/maps/place/Haanji+Amritsari+Kulchas/@23.058902,72.5164117,17z/data=!3m1!4b1!4m6!3m5!1s0x395e9d00eba08f87:0x47d216ccf3b00b6a!8m2!3d23.058902!4d72.5164117!16s%2Fg%2F11mc756jfl?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": "23.058902",
+    "longitude": "72.5164117",
+    "rating": "",
+    "reviewsCount": "497",
+    "openingHours": "Show open hours for the week",
+    "logo": null,
+    "images": [
+      "/images/gmap_1780373069876_1.jpg",
+      "/images/gmap_1780373070126_2.jpg",
+      "/images/gmap_1780373070511_3.jpg",
+      "/images/gmap_1780373070752_4.jpg",
+      "/images/gmap_1780373071042_5.jpg",
+      "/images/gmap_1780373071357_6.jpg",
+      "/images/gmap_1780373071657_7.jpg",
+      "/images/gmap_1780373071932_8.jpg",
+      "/images/gmap_1780373072148_9.jpg",
+      "/images/gmap_1780373072377_10.jpg",
+      "/images/gmap_1780373072671_11.jpg",
+      "/images/gmap_1780373072887_12.jpg",
+      "/images/gmap_1780373073102_13.jpg",
+      "/images/gmap_1780373073314_14.jpg",
+      "/images/gmap_1780373073533_15.jpg",
+      "/images/gmap_1780373073792_16.jpg",
+      "/images/gmap_1780373069529_0.jpg"
+    ],
+    "description": "",
+    "socials": {}
+  },
+  "content": {
+    "hero": {
+      "headline": "Amritsar's Soul Lives in Thaltej",
+      "subheadline": "Every kulcha tells a story of Punjab's heart, hand-rolled with love and stuffed with authentic flavors. Right here in Shakti Extol, we bring you the warmth of Amritsari kitchens where every bite feels like home.",
+      "cta": "Order Now",
+      "ctaSecondary": "View Menu"
+    },
+    "about": {
+      "title": "From Amritsar's Streets to Shakti Extol",
+      "story": "Our journey began in the bustling lanes of Amritsar, where kulcha-making is an art passed down through generations. When we opened our doors in Shakti Extol, we brought with us the authentic recipes and the same clay tandoor that gives our kulchas their signature char. Here in Thaltej, we've created a little corner of Punjab where every meal feels like a family gathering.",
+      "highlights": [
+        {
+          "icon": "🔥",
+          "title": "Clay Tandoor Magic",
+          "description": "Hand-rolled kulchas cooked in traditional clay tandoors for that authentic smoky flavor"
+        },
+        {
+          "icon": "👨‍🍳",
+          "title": "Amritsari Recipes",
+          "description": "Time-tested family recipes brought straight from the holy city of Amritsar"
+        },
+        {
+          "icon": "🌾",
+          "title": "Fresh Daily Dough",
+          "description": "Every kulcha starts with dough made fresh each morning using traditional techniques"
+        },
+        {
+          "icon": "❤️",
+          "title": "497 Happy Hearts",
+          "description": "Serving authentic Punjabi love one kulcha at a time to our Ahmedabad family"
+        }
+      ]
+    },
+    "services": {
+      "title": "Taste Punjab's Heart on Your Plate",
+      "items": [
+        {
+          "icon": "🫓",
+          "title": "Signature Stuffed Kulchas",
+          "description": "From classic aloo to paneer masala, each kulcha is stuffed with love and cooked to golden perfection in our clay tandoor."
+        },
+        {
+          "icon": "🍛",
+          "title": "Authentic Punjabi Thalis",
+          "description": "Complete meals featuring our famous kulchas with dal makhani, raita, and pickles that taste like they're straight from Punjab."
+        },
+        {
+          "icon": "🥛",
+          "title": "Traditional Lassi & Chaas",
+          "description": "Creamy, refreshing drinks made the old-fashioned way to perfectly complement your spicy kulcha feast."
+        },
+        {
+          "icon": "🍖",
+          "title": "Tandoori Delights",
+          "description": "Succulent meats and vegetables kissed by flames in our traditional tandoor, bringing authentic smokiness to every bite."
+        },
+        {
+          "icon": "🏠",
+          "title": "Family Feast Platters",
+          "description": "Generous portions designed for sharing, because the best Punjabi meals happen when the whole family gathers around."
+        },
+        {
+          "icon": "📦",
+          "title": "Hot Home Delivery",
+          "description": "Your favorite kulchas delivered fresh and hot to your doorstep across Thaltej and surrounding areas."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Stories from Our Extended Family",
+      "items": [
+        {
+          "name": "Rajesh Patel",
+          "role": "Regular Customer",
+          "text": "The aloo kulcha here reminds me of my college days in Chandigarh. Absolutely authentic taste and the staff treats you like family.",
+          "rating": 5
+        },
+        {
+          "name": "Priya Sharma",
+          "role": "Food Enthusiast",
+          "text": "Finally found a place in Ahmedabad that makes kulchas the way they should be made. The tandoor flavor is incredible and portions are generous.",
+          "rating": 5
+        },
+        {
+          "name": "Amit Singh",
+          "role": "Local Resident",
+          "text": "Been coming here with my family every weekend. Kids love the paneer kulcha and I'm addicted to their dal makhani. Pure comfort food.",
+          "rating": 5
+        }
+      ]
+    },
+    "faq": {
+      "title": "Everything You Want to Know",
+      "items": [
+        {
+          "question": "What makes your kulchas different from other places?",
+          "answer": "We use traditional clay tandoors and authentic Amritsari recipes passed down through generations. Every kulcha is hand-rolled and cooked to order for that perfect char and texture."
+        },
+        {
+          "question": "Do you offer home delivery in Thaltej area?",
+          "answer": "Yes! We deliver hot, fresh kulchas across Thaltej, Bopal, and nearby areas. Call us at 087805 93527 to place your order."
+        },
+        {
+          "question": "Are there vegetarian options available?",
+          "answer": "Absolutely! Most of our menu is vegetarian including our famous aloo, paneer, gobi, and mixed vegetable kulchas, along with dal makhani and other Punjabi favorites."
+        },
+        {
+          "question": "Can you accommodate large family orders?",
+          "answer": "Of course! We specialize in family feast platters and can handle large orders. Just give us a call in advance so we can prepare everything fresh for you."
+        },
+        {
+          "question": "What are your most popular kulcha varieties?",
+          "answer": "Our aloo kulcha and paneer masala kulcha are customer favorites, but the mixed vegetable and gobi kulchas are also incredibly popular among locals."
+        },
+        {
+          "question": "Do you use authentic ingredients from Punjab?",
+          "answer": "We source key spices and ingredients to maintain authenticity, and our cooking methods remain true to traditional Amritsari style with our clay tandoor setup."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Come Hungry, Leave Happy",
+      "subtitle": "Find us on Zydus Hospital Road, where Punjab meets Gujarat"
+    },
+    "cta": {
+      "title": "Craving Authentic Amritsari Kulchas?",
+      "subtitle": "Don't let hunger wait - hot kulchas are just a call away",
+      "button": "Order Now"
+    },
+    "meta": {
+      "title": "Haanji Amritsari Kulchas | Authentic Punjabi Food in Thaltej, Ahmedabad",
+      "description": "Authentic Amritsari kulchas & Punjabi cuisine in Shakti Extol, Thaltej. Clay tandoor cooked, family recipes. Order now: 087805 93527"
+    }
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "type": "home",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "variant": "split"
+        },
+        {
+          "id": "gallery-preview",
+          "type": "gallery",
+          "variant": "grid"
+        },
+        {
+          "id": "testimonials-preview",
+          "type": "testimonials",
+          "variant": "cards"
+        },
+        {
+          "id": "home-cta",
+          "type": "cta",
+          "variant": "banner"
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "From Amritsar's Streets to Shakti Extol",
+      "type": "about",
+      "sections": [
+        {
+          "id": "about-full",
+          "type": "narrative",
+          "variant": "split-image"
+        },
+        {
+          "id": "highlights",
+          "type": "grid",
+          "columns": 2,
+          "variant": "compact"
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "title": "Taste Punjab's Heart on Your Plate",
+      "type": "services",
+      "sections": [
+        {
+          "id": "services-full",
+          "type": "grid",
+          "columns": 3,
+          "variant": "detailed"
+        }
+      ]
+    },
+    {
+      "slug": "gallery",
+      "title": "Gallery",
+      "type": "gallery",
+      "sections": [
+        {
+          "id": "gallery-full",
+          "type": "gallery",
+          "variant": "masonry"
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Come Hungry, Leave Happy",
+      "type": "contact",
+      "sections": [
+        {
+          "id": "contact-full",
+          "type": "contact",
+          "variant": "split-map"
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "design": {
+    "colors": {
+      "primary": "#e67e22",
+      "primaryHover": "#d35400",
+      "secondary": "#f39c12",
+      "accent": "#d4af37",
+      "background": "#faf7f2",
+      "surface": "#ffffff",
+      "text": "#2c3e50",
+      "textMuted": "#7f8c8d",
+      "border": "#ecf0f1"
+    },
+    "typography": {
+      "headingFont": "Playfair Display",
+      "bodyFont": "DM Sans",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "baseSize": 16,
+      "scale": 1.25,
+      "lineHeight": 1.6
+    },
+    "spacing": {
+      "sectionPadding": "80px",
+      "containerWidth": "1200px",
+      "cardPadding": "24px",
+      "gap": "24px"
+    },
+    "radius": {
+      "button": "8px",
+      "card": "12px",
+      "image": "8px"
+    },
+    "shadows": {
+      "card": "0 4px 6px rgba(0, 0, 0, 0.07)",
+      "cardHover": "0 10px 25px rgba(0, 0, 0, 0.15)"
+    },
+    "darkMode": false
+  }
+}

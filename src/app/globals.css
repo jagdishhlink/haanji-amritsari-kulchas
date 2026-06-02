@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #e67e22;
+  --color-secondary: #f39c12;
+  --color-accent: #d4af37;
+  --color-bg: #faf7f2;
+  --color-text: #2c3e50;
+  --color-muted: #7f8c8d;
+  --color-surface: #ffffff;
+  --color-border: #ecf0f1;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
